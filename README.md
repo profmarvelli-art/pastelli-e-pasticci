@@ -2,7 +2,8 @@
 
 Giochi per bambini piccoli, da usare anche senza internet:
 
-- **Colora**: otto disegni da riempire con un tocco o con il dito
+- **Colora**: sedici disegni, facili o con più particolari, da riempire con un tocco o con il dito
+- **Disegna**: sei fogli a mano libera con colori e texture, anche ripassando una figura sotto il foglio
 - **Memoria**: coppie uguali o simili tra figure, lettere e numeri
 - **Scrivi**: numeri da 0 a 10 e lettere, seguendo tratteggio e frecce
 
